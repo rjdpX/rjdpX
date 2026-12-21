@@ -1,59 +1,33 @@
-<!--
-  rjdpX/rjdpX is a ✨ special ✨ repo because its README.md appears on your GitHub profile.
--->
+<img src="assets/banner.png" alt="Perception that ships. Rajdeep Banerjee, robotics and machine learning" width="100%" />
 
-<!-- Optional banner: replace with your LinkedIn banner or site og image -->
-<!-- ![Banner](https://check-with-rajdeep.vercel.app/og.png) -->
-<img width="1584" height="396" alt="linkedin_banner_03" src="https://github.com/user-attachments/assets/8fae442d-8a18-49c6-b667-b4b8cde57327" />
+# Rajdeep Banerjee
 
-# Hi, I'm Rajdeep 👋
+**Perception that ships.** Robotics and machine learning engineer. M.S. Robotics at WPI, Graduate Researcher at ACP Lab. Previously Senior ML Engineer at ZF Group, building computer vision for autonomous driving.
 
-**MS Robotics @ WPI (2025–2027) · ex-ZF (ML) · ex-Accenture**  
-Engineering the future: **AI, Robotics & Autonomous Mobility**
-
-- Worcester Polytechnic Institute — **Robotics (Master’s)**
-- 🧠 Former **Machine Learning Engineer @ ZF Group** (CV for ADAS/Autonomy)
-- 🛠 Former **Application Dev @ Accenture** (Fast-Track promotion)
+[Portfolio](https://check-with-rajdeep.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rajdeepforreal/) · [Email](mailto:checkwith.rajdeep@gmail.com) · rbanerjee1@wpi.edu
 
 ---
 
-## 🚀 What I’m focused on
-- **Computer Vision for autonomy** — traffic light recognition, driver distraction detection  
-- **LLM + Document AI** — certificate classification & extraction (LayoutLM, Azure AI Document Intelligence, PaddleOCR, PyMuPDF, Docling, LlamaParse, PDFMiner)  
-- **Reliable ML deployment** — safety-critical thresholds, latency/accuracy benchmarking
+## Now
 
----
+- **Research at ACP Lab (WPI):** reliable 3D from a single camera by fusing monocular depth, event-camera cues and inertial data; vision-language models with safety guarantees for robot navigation.
+- **Teaching at WPI:** Graduate Assistant for ME 2312 and Graduate Tutor for ECE 2019.
 
-## 🧩 Selected Projects
-- **Traffic Light Recognition** — CV pipeline for robust, real-world conditions (PyTorch, OpenCV)  
-- **Driver Distraction Detection** — ML model for attention/distraction levels (time series / vision)  
-- **Certificate Classification (Doc AI)** — LLM + OCR stack for classification & key-field extraction
+## Selected work
 
-> Live portfolio: **https://check-with-rajdeep.vercel.app**  
-> (Resume available at `/resume.pdf`)
+| Project | What it is |
+| --- | --- |
+| [Real-time 3D mapping on a Jetson](https://github.com/rjdpX/vins-depth-nvblox-slam) | One camera to a live 3D map. VINS-Fusion, OpenVINS, Depth Anything V3, TensorRT and NVBlox on a Jetson Orin. Pose rate raised from 15 Hz to 100 Hz. |
+| [Robot policies that learn more than one way](https://github.com/rjdpX/Hyper-GoalNext) | Extends a NeurIPS 2025 hypernetwork method with a conditional VAE so policies keep several valid solutions. |
+| [Generative models, built from scratch](https://github.com/rjdpX/GenAI-X) | Autoregressive models, probabilistic PCA, graph generation and VAEs in PyTorch. |
+| Traffic light recognition (ZF) | Faster R-CNN pipeline, 98.6% accuracy, in production. |
+| Driver distraction detection (ZF) | Motion-only model, 92.65% accuracy on an Infineon AURIX ECU. |
 
----
+## Tools
 
-## 🛠️ Tech & Tools
-**Python · PyTorch · TensorFlow · OpenCV · scikit-learn · pandas**  
-**LLMs/Doc AI:** LayoutLM, Azure AI Document Intelligence, PaddleOCR, PyMuPDF, Docling, LlamaParse, PDFMiner   
-**Data/ETL & Viz:** SAP BODS, QlikView, Tableau, Power BI, Informatica  
-**Other:** Git, Linux, Docker, WSL
+**Perception:** Faster R-CNN, monocular and metric depth, SLAM, visual-inertial odometry, point clouds, vision-language models
+**Robotics:** ROS 2, VINS-Fusion, OpenVINS, NVBlox, RealSense D455, Jetson Orin, TensorRT
+**ML:** Python, PyTorch, TensorFlow, C++, CUDA
+**Workflow:** Linux, Git, Docker
 
----
-
-## 🔗 Links
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge)](https://check-with-rajdeep.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/rajdeepforreal/)
-[![X (Twitter)](https://img.shields.io/badge/X-000?logo=x&logoColor=white&style=for-the-badge)](https://twitter.com/checkwithRaj)
-[![Email](https://img.shields.io/badge/Email-181717?logo=gmail&logoColor=white&style=for-the-badge)](mailto:checkwith.rajdeep@example.com)
-
----
-<img width="844" height="1500" alt="phone_background" src="https://github.com/user-attachments/assets/488dcdfb-5b58-4472-9ee0-768ce6ba09ad" />
-
----
-
-## 📈 GitHub Stats
-![Rajdeep's GitHub stats](https://github-readme-stats.vercel.app/api?username=rjdpX&show_icons=true&theme=transparent)
-<!-- Optional: Top languages card -->
-<!-- ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rjdpX&layout=compact&theme=transparent) -->
+![Rajdeep's GitHub stats](https://github-readme-stats.vercel.app/api?username=rjdpX&show_icons=true&theme=transparent&hide_border=true)
